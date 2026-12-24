@@ -39,6 +39,7 @@ const projects = [
     ],
     github:
       "https://github.com/Sandy24lukhele/facata-fraud-intelligence",
+    demo: "https://facata-fraud-intelligence.vercel.app/",
     status: "Under Development",
   },
   {
